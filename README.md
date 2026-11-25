@@ -14,7 +14,7 @@ The system includes dynamic web pages and an admin panel to manage advertisement
 - Admin panel for chatbot management and advertisement management
 - Add/Edit chatbot questions and answers
 - Responsive UI design
-- Real-time query handling
+
 
 ---
 
