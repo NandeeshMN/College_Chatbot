@@ -22,6 +22,7 @@ The system includes dynamic web pages and an admin panel to manage advertisement
 - Frontend: HTML, CSS, JavaScript,ReactJS, Typescript 
 - Backend: Node.js, express.js
 - Database: MySQL
+  
 
 
 ---
@@ -45,7 +46,7 @@ The system includes dynamic web pages and an admin panel to manage advertisement
 ---
 
 ### Objective
-- Improve communication between students and college
+- Improve communication between students Parents and college
 - Automate query handling using chatbot
 - Provide centralized access to academic information
 
